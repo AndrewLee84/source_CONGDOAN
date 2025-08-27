@@ -1,0 +1,108 @@
+﻿Imports Microsoft.VisualBasic.CompilerServices
+Imports System
+Imports System.Data
+Imports System.Windows.Forms
+Imports System.Data.SqlClient
+Public Class clsDChamLoDoanVien
+    Inherits DALSQL
+    Public Function QuoteString(ByVal s As String) As String
+        Return s.Replace("'", "''")
+    End Function
+
+    Public Function getTable(ByVal m_sSP_Name As String)
+        Dim table As DataTable
+        'Thuc thi cau truy van
+        Try
+            table = Me.getTableProcedure(m_sSP_Name)
+        Catch ex As Exception
+            MessageBox.Show(ex.ToString, "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return table
+    End Function
+
+    Public Function getTable_CoThamSo(ByVal m_sSP_Name As String, ByVal ParamArray SqlParam As SqlParameter()) As DataTable
+        Dim table As DataTable
+        'Thuc thi cau truy van
+        Try
+            table = Me.getTableProcedure(m_sSP_Name, SqlParam)
+        Catch ex As Exception
+            MessageBox.Show(ex.ToString, "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return table
+    End Function
+
+    Public Function LoadDS(ByVal obj As objChamLoDoanVien) As DataTable
+        Dim table As DataTable
+        Dim strSQL As String = ""
+
+        If obj.CHONBANG = 1 Then
+            strSQL += "SELECT * FROM CD_THAMHOIDOANVIEN WHERE CD_MANV = N'" & Me.QuoteString(obj.MANV) & "'" & " AND CD_THANGNAM ='" & Me.QuoteString(obj.THANG) & "'"
+        End If
+        If obj.CHONBANG = 2 Then
+            strSQL += "SELECT * FROM CD_HOANCANHDOANVIEN WHERE CD_MANV = N'" & Me.QuoteString(obj.MANV) & "'" & " AND RIGHT(CD_THANGNAM,4) ='" & Me.QuoteString(obj.THANG) & "'"
+        End If
+        If obj.CHONBANG = 3 Then
+            strSQL += "SELECT * FROM CD_QUYTAMLONGVANG WHERE CD_MANV = N'" & Me.QuoteString(obj.MANV) & "'" & " AND RIGHT(CD_THANGNAM,4) ='" & Me.QuoteString(obj.THANG) & "'"
+        End If
+
+        Try
+            table = Me.getTableSQL(strSQL)
+        Catch exception1 As Exception
+            ProjectData.SetProjectError(exception1)
+            Dim exception As Exception = exception1
+            MessageBox.Show(exception.Message)
+            table = Nothing
+            ProjectData.ClearProjectError()
+        End Try
+        Return table
+    End Function
+
+    Public Function InsertInfo(ByVal obj As objChamLoDoanVien) As Boolean
+        Dim flag As Boolean
+        Dim strSQL As String = "BEGIN TRANSACTION" & ChrW(13) & ChrW(10)
+        strSQL = (strSQL & "SET TRANSACTION ISOLATION LEVEL SERIALIZABLE" & ChrW(13) & ChrW(10))
+
+        If obj.CHONBANG = 1 Then
+            strSQL = ((String.Concat(New String() {strSQL, "insert into CD_THAMHOIDOANVIEN(CD_MANV, CD_THANGNAM, CD_SOTIEN, CD_LYDO) values(N'", Me.QuoteString(obj.MANV), "',N'", Me.QuoteString(obj.THANG), "',N'", Me.QuoteString(obj.SOTIEN), "',N'", Me.QuoteString(obj.LYDO)}) & "')" & ChrW(13) & ChrW(10) & "if(@@ERROR<>0)" & ChrW(13) & ChrW(10)) & "ROLLBACK TRANSACTION" & ChrW(13) & ChrW(10) & "COMMIT TRANSACTION")
+        End If
+        If obj.CHONBANG = 2 Then
+            strSQL = ((String.Concat(New String() {strSQL, "insert into CD_HOANCANHDOANVIEN(CD_MANV, CD_THANGNAM, CD_NGHEO, CD_CANNGHEO) values(N'", Me.QuoteString(obj.MANV), "',N'", Me.QuoteString(obj.THANG), "',N'", Me.QuoteString(obj.NGHEO), "',N'", Me.QuoteString(obj.CANNGHEO)}) & "')" & ChrW(13) & ChrW(10) & "if(@@ERROR<>0)" & ChrW(13) & ChrW(10)) & "ROLLBACK TRANSACTION" & ChrW(13) & ChrW(10) & "COMMIT TRANSACTION")
+        End If
+        If obj.CHONBANG = 3 Then
+            strSQL = ((String.Concat(New String() {strSQL, "insert into CD_QUYTAMLONGVANG(CD_MANV, CD_THANGNAM, CD_SOTIEN, CD_GHICHU) values(N'", Me.QuoteString(obj.MANV), "',N'", Me.QuoteString(obj.THANG), "',N'", Me.QuoteString(obj.SOTIEN), "',N'", Me.QuoteString(obj.GHICHU)}) & "')" & ChrW(13) & ChrW(10) & "if(@@ERROR<>0)" & ChrW(13) & ChrW(10)) & "ROLLBACK TRANSACTION" & ChrW(13) & ChrW(10) & "COMMIT TRANSACTION")
+        End If
+        Try
+            flag = Me.execSQL(strSQL)
+        Catch exception1 As Exception
+            ProjectData.SetProjectError(exception1)
+            Dim exception As Exception = exception1
+            MessageBox.Show(exception.Message, "Th" & ChrW(244) & "ng b" & ChrW(225) & "o")
+            flag = False
+            ProjectData.ClearProjectError()
+        End Try
+        Return flag
+    End Function
+
+    Public Function UpdateInfo(ByVal obj As objChamLoDoanVien) As Boolean
+        Dim flag As Boolean
+        Dim strSQL As String = "BEGIN TRANSACTION" & ChrW(13) & ChrW(10)
+
+        If obj.CHONBANG = 3 Then
+            strSQL = "UPDATE CD_QUYTAMLONGVANG "
+            strSQL = strSQL + " SET CD_SOTIEN = N'" + Me.QuoteString(obj.SOTIEN) + "',"
+            strSQL = strSQL + " CD_GHICHU = N'" + Me.QuoteString(obj.GHICHU) + "'"
+            strSQL = strSQL + " WHERE CD_MANV = '" + Me.QuoteString(obj.MANV) + "'"
+            strSQL = strSQL + " AND CD_THANGNAM = '" + Me.QuoteString(obj.THANG) + "'"
+        End If
+        Try
+            flag = Me.execSQL(strSQL)
+        Catch exception1 As Exception
+            ProjectData.SetProjectError(exception1)
+            Dim exception As Exception = exception1
+            MessageBox.Show(exception.Message)
+            flag = False
+            ProjectData.ClearProjectError()
+        End Try
+        Return flag
+    End Function
+End Class

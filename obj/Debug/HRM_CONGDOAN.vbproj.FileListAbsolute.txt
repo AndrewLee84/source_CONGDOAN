@@ -1,0 +1,542 @@
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\ResolveAssemblyReference.cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+E:\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+E:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+E:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+E:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+E:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+E:\SVN_CONGDOAN\obj\Debug\ResolveAssemblyReference.cache
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+E:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+D:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+D:\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+D:\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+D:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+D:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+D:\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+D:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\SVN_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\ResolveAssemblyReference.cache
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\shared\Source code Hệ thống\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbprojResolveAssemblyReference.cache
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+F:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbprojResolveAssemblyReference.cache
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+E:\HRM CONG DOAN\40_246\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbprojResolveAssemblyReference.cache
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+D:\SOURCE\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\Interop.MSCommLib.dll
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\SOURCE\SVN_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+C:\Source\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+C:\Source\SVN_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+C:\Source\SVN_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.xml
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.pdb
+C:\Source\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe
+C:\Source\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.pdb
+C:\Source\SVN_CONGDOAN\bin\Debug\HRM_CONGDOAN.xml
+C:\Source\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+C:\Source\SVN_CONGDOAN\bin\Debug\Interop.MSCommLib.dll
+C:\Source\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+C:\Source\SVN_CONGDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+C:\Source\SVN_CONGDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbprojResolveAssemblyReference.cache
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+C:\Source\SVN_CONGDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+C:\Source\GitLab\htcongdoan\bin\Debug\HRM_CONGDOAN.exe.config
+C:\Source\GitLab\htcongdoan\obj\Debug\Interop.MSFlexGridLib.dll
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.exe
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.xml
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.pdb
+C:\Source\GitLab\htcongdoan\bin\Debug\HRM_CONGDOAN.exe
+C:\Source\GitLab\htcongdoan\bin\Debug\HRM_CONGDOAN.pdb
+C:\Source\GitLab\htcongdoan\bin\Debug\HRM_CONGDOAN.xml
+C:\Source\GitLab\htcongdoan\bin\Debug\Microsoft.Office.Interop.Word.dll
+C:\Source\GitLab\htcongdoan\bin\Debug\Interop.MSCommLib.dll
+C:\Source\GitLab\htcongdoan\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+C:\Source\GitLab\htcongdoan\bin\Debug\Microsoft.Office.Interop.Word.xml
+C:\Source\GitLab\htcongdoan\bin\Debug\Interop.MSFlexGridLib.dll
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.vbprojResolveAssemblyReference.cache
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.MyResource.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.Resources.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+C:\Source\GitLab\htcongdoan\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\HRM_CONGDOAN.exe.config
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\HRM_CONGDOAN.exe
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\HRM_CONGDOAN.pdb
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\HRM_CONGDOAN.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\adodb.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Core.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Excel.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.IO.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Reports.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Word.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Math.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Shared.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.AppStylistSupport.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.Misc.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.SupportDialogs.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraGauge.v11.1.Design.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinEditors.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinExplorerBar.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.DocumentExport.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.ExcelExport.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.WordWriter.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinListView.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinPrintPreviewDialog.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinSchedule.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTabbedMdi.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTabControl.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinToolbars.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTree.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Tools.Excel.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\System.Web.Services.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Interop.MSCommLib.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.FormulaBuilder.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGauge.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinMaskedEdit.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinDock.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinFormattedText.WordWriter.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinStatusBar.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.VisualStudio.Tools.Applications.Runtime.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Tools.Common.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\stdole.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinDataSource.v11.1.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Core.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Excel.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.IO.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Reports.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Documents.Word.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Math.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Shared.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.AppStylistSupport.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.Misc.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.SupportDialogs.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinEditors.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinExplorerBar.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.DocumentExport.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.ExcelExport.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGrid.WordWriter.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinListView.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinPrintPreviewDialog.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinSchedule.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTabbedMdi.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTabControl.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinToolbars.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinTree.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Tools.Excel.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.FormulaBuilder.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinGauge.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinMaskedEdit.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinDock.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinFormattedText.WordWriter.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinStatusBar.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.VisualStudio.Tools.Applications.Runtime.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Microsoft.Office.Tools.Common.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Infragistics2.Win.UltraWinDataSource.v11.1.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\bin\Debug\Interop.MSFlexGridLib.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.AssemblyReference.cache
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\Interop.MSCommLib.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\Interop.MSFlexGridLib.dll
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.MyResource.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.Resources.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.cache
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.exe.licenses
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.CoreCompileInputs.cache
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.vbproj.CopyComplete
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.exe
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.xml
+D:\HRM\9_CongDoan\SourceCode\htcongdoan\obj\Debug\HRM_CONGDOAN.pdb
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\HRM_CONGDOAN.exe.config
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\HRM_CONGDOAN.exe
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\HRM_CONGDOAN.pdb
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\HRM_CONGDOAN.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\adodb.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Core.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Excel.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.IO.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Reports.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Word.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Math.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Shared.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.AppStylistSupport.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.Misc.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.SupportDialogs.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraGauge.v11.1.Design.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinEditors.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinExplorerBar.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.DocumentExport.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.ExcelExport.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.WordWriter.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinListView.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinPrintPreviewDialog.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinSchedule.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTabbedMdi.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTabControl.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinToolbars.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTree.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Interop.Word.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Tools.Excel.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\System.Web.Services.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Interop.MSCommLib.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.FormulaBuilder.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGauge.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinMaskedEdit.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinDock.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinFormattedText.WordWriter.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinStatusBar.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.VisualStudio.Tools.Applications.Runtime.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Tools.Common.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\stdole.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinDataSource.v11.1.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Core.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Excel.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.IO.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Reports.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Documents.Word.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Math.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Shared.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.AppStylistSupport.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.Misc.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.SupportDialogs.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinEditors.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinExplorerBar.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.DocumentExport.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.ExcelExport.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGrid.WordWriter.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinListView.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinPrintPreviewDialog.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinSchedule.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTabbedMdi.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTabControl.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinToolbars.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinTree.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Interop.Word.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Tools.Excel.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.FormulaBuilder.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinGauge.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinMaskedEdit.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinDock.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinFormattedText.WordWriter.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinStatusBar.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.VisualStudio.Tools.Applications.Runtime.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Microsoft.Office.Tools.Common.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinCalcManager.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Infragistics2.Win.UltraWinDataSource.v11.1.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\bin\Debug\Interop.MSFlexGridLib.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.vbproj.AssemblyReference.cache
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\Interop.MSCommLib.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmChamLoDoanVien.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmTienTLV.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmTienTHDV.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmHoTroTrungThu.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.MyResource.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.FrmConnectDB.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmMainMain.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.Resources.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmStatus.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmBCHDCongDoan.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmDSNQSN.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmDSDV.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.vbproj.GenerateResource.cache
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.exe.licenses
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.vbproj.CoreCompileInputs.cache
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.vbproj.CopyComplete
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.exe
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.xml
+C:\Users\Anh IT\OneDrive\YIHSHUO\GIT\source_CONDOAN\obj\Debug\HRM_CONGDOAN.pdb

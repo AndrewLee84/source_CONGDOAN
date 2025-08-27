@@ -1,0 +1,171 @@
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\CollapsibleSplitter.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Joaqs.UI.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\log4net.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Microsoft.Vbe.Interop.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\office.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\SandBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\XPCommonControls.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\XPExplorerBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.exe.config
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmLang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmMain.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.en-US.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.vi-VN.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.exe.licenses
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.zh-TW.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\bin\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\HRM_QLRAC\obj\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.exe.config
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\CollapsibleSplitter.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Joaqs.UI.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\log4net.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Microsoft.Vbe.Interop.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\office.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\SandBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\XPCommonControls.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\XPExplorerBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmLang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.en-US.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.vi-VN.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.zh-TW.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.exe.licenses
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVN RAC KHU A\HRM_QLRAC\obj\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\CollapsibleSplitter.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Joaqs.UI.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\log4net.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Microsoft.Vbe.Interop.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\office.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\SandBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\XPCommonControls.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\XPExplorerBar.DLL
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmLang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.en-US.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.vi-VN.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.MyResource.zh-TW.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmLoadBaoCaoKhachHang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmNhapDuLieuRac.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmXemDuLieuRac.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmChatThai.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmDonVi.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\Interop.MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmPhuongPhapXuLy.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmThongKeLuongChatThaiTrongThangTheoDonVi.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmThongKeLuongChatThaiTrongThang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmPhuongPhapXL.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmHienThi.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmThongKeBaoCaoKhachHang.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.frmDanhMucBaoCao.resources
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.ResolveComReference.cache
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\AxInterop.MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\HRM_QLRAC.exe.config
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\bin\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\en-US\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\vi-VN\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\zh-TW\HRM_QLRAC.resources.dll
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.exe
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.xml
+D:\8 CHUONG TRINH CAN RAC\KHU A\SVNA\HRM_QLRAC\obj\Release\HRM_QLRAC.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\CollapsibleSplitter.DLL
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Joaqs.UI.DLL
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\log4net.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Microsoft.Vbe.Interop.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\office.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\SandBar.DLL
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\XPCommonControls.DLL
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\XPExplorerBar.DLL
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\Interop.MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.ResolveComReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\HRM_QLRAC_B.exe.config
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\HRM_QLRAC_B.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Release\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmNhapDuLieuRac.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Release\HRM_QLRAC_B.pdb

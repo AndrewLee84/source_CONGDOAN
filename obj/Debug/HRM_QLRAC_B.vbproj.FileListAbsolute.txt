@@ -1,0 +1,60 @@
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\HRM_QLRAC_B.exe.config
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\Interop.MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.vbproj.ResolveComReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\HRM_QLRAC_B.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\bin\Debug\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmNhapDuLieuRac.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC\obj\Debug\HRM_QLRAC_B.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\HRM_QLRAC_B.exe.config
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\Interop.MSCommLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.vbproj.ResolveComReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\HRM_QLRAC_B.exe
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\HRM_QLRAC_B.pdb
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\HRM_QLRAC_B.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\Microsoft.Office.Interop.Word.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\Microsoft.Office.Interop.SmartTag.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\Microsoft.Office.Interop.Word.xml
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\bin\Debug\Interop.MSFlexGridLib.dll
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\ResolveAssemblyReference.cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmDangNhap.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmNhapDuLieuRac.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmCapquyen.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmNguoiDung.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.MyResource.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.FrmConnectDB.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmMainMain.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.Resources.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmStatus.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.vbproj.GenerateResource.Cache
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.frmThongKeTheoLoaiRacNam.resources
+D:\8 CHUONG TRINH CAN RAC\HRM_QLRAC_B\obj\Debug\HRM_QLRAC_B.exe.licenses
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_QLRAC_B.exe.config
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\Interop.MSCommLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\Interop.MSFlexGridLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_QLRAC_B.vbproj.ResolveComReference.cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_QLRAC_B.exe
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_QLRAC_B.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Debug\HRM_QLRAC_B.pdb
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Debug\HRM_CONGDOAN.exe.config

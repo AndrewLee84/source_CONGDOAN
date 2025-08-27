@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<form>
+	<attributes>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+    		<frmA name="tên thuộc tính" value="giá trị thiết lập"/>
+	</attributes>
+	<controls>
+		<dgrMayChamCong>
+			<coldgrcongviec tblColName="STT" title="STT" hide="false" formatCell="" width="40" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="1"/>
+			<coldgrcongviec tblColName="HOTEN" title="Họ và tên" hide="false" formatCell="" width="150" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="2"/>
+     			<coldgrcongviec tblColName="DONVI" title="Đơn vị" hide="false" formatCell="" width="120" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="3"/>
+      			<coldgrcongviec tblColName="SOTHE" title="Số thẻ" hide="false" formatCell="" width="70" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="4"/>
+			<coldgrcongviec tblColName="SOQD" title="SOQD" hide="false" formatCell="" width="50" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="5"/>
+			<coldgrcongviec tblColName="DANTOC" title="Dân tộc" hide="false" formatCell="" width="60" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="6"/>
+			<coldgrcongviec tblColName="NAM" title="Nam" hide="false" formatCell="" width="50" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="7"/>
+      			<coldgrcongviec tblColName="NU" title="Nữ" hide="false" formatCell="" width="50" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="8"/>
+      			<coldgrcongviec tblColName="NGAYSINH" title="Ngày sinh" hide="false" formatCell="" width="105" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="9"/>
+			<coldgrcongviec tblColName="DANG" title="Đảng" hide="false" formatCell="" width="80" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="10"/>      			
+			<coldgrcongviec tblColName="CHUCVUCTY" title="Chức vụ Cty" hide="false" formatCell="" width="115" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="11"/>
+      			<coldgrcongviec tblColName="CHUCVUCD" title="Chức vụ CĐ" hide="false" formatCell="" width="110" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="12"/>
+			<coldgrcongviec tblColName="HOCVAN" title="Học vấn" hide="false" formatCell="" width="60" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="13"/>
+			<coldgrcongviec tblColName="CHUYENMON" title="Chuyên môn" hide="false" formatCell="" width="160" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="14"/>
+			<coldgrcongviec tblColName="CHINHTRI" title="Chính trị" hide="false" formatCell="" width="70" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="15"/>			
+			<coldgrcongviec tblColName="NGAYVAOCTY" title="Ngày vào Cty" hide="false" formatCell="" width="115" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="16"/>
+			<coldgrcongviec tblColName="NGAYKYHD" title="Ngày ký HĐ" hide="false" formatCell="" width="115" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="17"/>
+			<coldgrcongviec tblColName="NGAYVAOCD" title="Ngày vào CĐ" hide="false" formatCell="" width="115" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="18"/>
+			<coldgrcongviec tblColName="GHICHU" title="Ghi chú" hide="false" formatCell="" width="195" HtextAlign="0" VtextAlign="0" HtitAlign="0" VtitAlign="0" positionCol="19"/>
+	
+		</dgrMayChamCong>
+	</controls>
+</form>

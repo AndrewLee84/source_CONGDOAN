@@ -1,0 +1,768 @@
+﻿Imports Infragistics.Win
+Imports Infragistics.Win.Misc
+Imports Infragistics.Win.UltraWinEditors
+Imports Infragistics.Win.UltraWinGrid
+Imports Infragistics.Win.UltraWinTabControl
+Imports Infragistics.Win.UltraWinToolbars
+Imports Microsoft.VisualBasic
+Imports Microsoft.VisualBasic.CompilerServices
+Imports NJFLib.Controls
+Imports SteepValley.Windows.Forms
+Imports System
+Imports System.ComponentModel
+Imports System.Data
+Imports System.Diagnostics
+Imports System.Drawing
+Imports System.Resources
+Imports System.Runtime.CompilerServices
+Imports System.Windows.Forms
+Imports TD.SandBar
+Imports System.DBNull
+Imports System.Drawing.Bitmap
+Imports System.Configuration
+Imports System.Data.SqlClient
+Public Class frmChamLoDoanVien
+    Friend WithEvents d As clsDChamLoDoanVien  ' Nested Types
+    Friend WithEvents b As clsBChamLoDoanVien
+    Public Delegate Sub _errorRaiseEventHandler(ByVal messege As String)
+    Dim obj As New objChamLoDoanVien
+    Dim Table As New DataTable
+
+    Private Sub btnLuu_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnLuu.Activate
+        Select Case UltraTabControl1.SelectedTab.Index
+            Case 0
+                LuuDuLieuThamHoi()
+                XoaDuLieu_TH()
+                LoadDSThamHoi()
+                LoadGridView_TH()
+            Case 1
+                LuuDuLieuHoanCanh()
+                XoaDuLieu_HC()
+                LoadDSHoanCanh()
+                LoadGridView_HC()
+            Case 2
+                LuuDuLieuTLV()
+                XoaDuLieu_TLV()
+                'LoadDSQuyTLV()
+                LayDL()
+                LoadGridView_TLV()
+        End Select
+    End Sub
+
+    Private Sub btnXem_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnXem.Activate
+        Select Case UltraTabControl1.SelectedTab.Index
+            Case 0
+                LoadDSThamHoi()
+                LoadGridView_TH()
+            Case 1
+                LoadDSHoanCanh()
+                LoadGridView_HC()
+            Case 2
+                LoadDSQuyTLV()
+                LoadGridView_TLV()
+            Case 3
+                LoadDSBinhBau()
+                LoadGridView_BB()
+        End Select
+    End Sub
+
+    Private Sub LuuDuLieuThamHoi()
+        If Me.txtMaNV_TH.Text = "" Then
+            MessageBox.Show("Mã Nhân Viên Không Được Để Trống!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Exit Sub
+        Else
+            obj.MANV = Me.txtMaNV_TH.Text
+            obj.THANG = CDate(Me.dtpThamHoi.Value).Month.ToString + "/" + CDate(Me.dtpThamHoi.Value).Year.ToString
+            obj.LYDO = Me.txtLyDo.Text
+            If Me.txtSoTien_TH.Text = "" Then
+                obj.SOTIEN = 0
+            Else
+                obj.SOTIEN = Me.txtSoTien_TH.Text.ToString
+            End If
+            obj.CHONBANG = 1
+            Me.b = New clsBChamLoDoanVien
+            Table = Me.b.LoadDS(obj)
+            If Table.Rows.Count > 0 Then
+                MessageBox.Show("Đoàn Viên Đã Được Thêm!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                Exit Sub
+            Else
+                Me.b.InsertInfo(obj)
+                MessageBox.Show("Lưu Thành Công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            End If
+        End If
+    End Sub
+
+    Private Sub btnExcel_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnExcel.Activate
+        If Me.dgrBC.Rows.Count = 0 Then
+            MessageBox.Show("Chưa có dữ liệu!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+        Else
+            Me.SaveFileDialog1.Filter() = "Excell Files(*.xls)|*.xls|All Files(*.*)|*.*"
+            If Me.SaveFileDialog1.ShowDialog = Windows.Forms.DialogResult.OK Then
+                Me.UltraGridExcelExporter1.Export(Me.dgrBC, Me.SaveFileDialog1.FileName)
+                MessageBox.Show("Đã xuất excel xong.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            End If
+        End If
+    End Sub
+
+    Private Sub LuuDuLieuHoanCanh()
+        If Me.txtMaNV_HC.Text = "" Then
+            MessageBox.Show("Mã Nhân Viên Không Được Để Trống!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Exit Sub
+        Else
+            obj.MANV = Me.txtMaNV_HC.Text
+            obj.THANG = CDate(Me.dtpHoanCanh.Value).Year.ToString
+            If radNgheo.Checked = True Then
+                obj.NGHEO = 1
+            Else
+                obj.NGHEO = 0
+            End If
+            If radCanNgheo.Checked = True Then
+                obj.CANNGHEO = 1
+            Else
+                obj.CANNGHEO = 0
+            End If
+            obj.CHONBANG = 2
+            Me.b = New clsBChamLoDoanVien
+            Table = Me.b.LoadDS(obj)
+            If Table.Rows.Count > 0 Then
+                MessageBox.Show("Đoàn Viên Đã Được Thêm!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                Exit Sub
+            Else
+                Me.b.InsertInfo(obj)
+                MessageBox.Show("Lưu Thành Công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            End If
+        End If
+    End Sub
+
+    Private Sub LuuDuLieuTLV()
+        If Me.txtMaNV_TLV.Text = "" Then
+            MessageBox.Show("Mã Nhân Viên Không Được Để Trống!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Exit Sub
+        Else
+            obj.MANV = Me.txtMaNV_TLV.Text
+            obj.THANG = CDate(Me.dtpTLV.Value).Year.ToString
+            If Me.txtSoTien_TLV.Text = "" Then
+                obj.SOTIEN = 0
+            Else
+                obj.SOTIEN = Me.txtSoTien_TLV.Text.ToString
+            End If
+            obj.GHICHU = Me.txtGhiChu.Text
+            obj.CHONBANG = 3
+            Me.b = New clsBChamLoDoanVien
+            Table = Me.b.LoadDS(obj)
+            If Table.Rows.Count > 0 Then
+                'MessageBox.Show("Đoàn Viên Đã Được Thêm!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                'Exit Sub
+                Me.b.UpdateInfo(obj)
+                MessageBox.Show("Đã Update", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            Else
+                Me.b.InsertInfo(obj)
+                MessageBox.Show("Lưu Thành Công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            End If
+        End If
+    End Sub
+
+    Public Sub LoadDSThamHoi()
+        Me.b = New clsBChamLoDoanVien
+        Dim thang As String
+        thang = Me.dtpThamHoi.Value.Month.ToString + "/" + Me.dtpThamHoi.Value.Year.ToString
+        obj.THANG = thang
+        Dim SqlParam As SqlParameter() = {New SqlParameter("@THANG", SqlDbType.Text)}
+        SqlParam(0).Value = obj.THANG
+        Me.dgrBC.DataSource = Me.b.getTableProcedure_CoThamSo("LOADDS_THAMHOI_DOANVIEN", SqlParam)
+    End Sub
+
+    Public Sub LoadDSHoanCanh()
+        Me.b = New clsBChamLoDoanVien
+        Dim nam As String
+        nam = CDate(Me.dtpHoanCanh.Value).Year.ToString
+        obj.THANG = nam
+        Dim SqlParam As SqlParameter() = {New SqlParameter("@NAM", SqlDbType.Text)}
+        SqlParam(0).Value = obj.THANG
+        Me.dgrBC.DataSource = Me.b.getTableProcedure_CoThamSo("LOADDS_HOANCANH_DOANVIEN", SqlParam)
+    End Sub
+
+    Public Sub LoadDSQuyTLV()
+        Me.b = New clsBChamLoDoanVien
+        Dim nam As String
+        nam = CDate(Me.dtpTLV.Value).Year.ToString
+        obj.THANG = nam
+        Dim SqlParam As SqlParameter() = {New SqlParameter("@NAM", SqlDbType.Text)}
+        SqlParam(0).Value = obj.THANG
+        Me.dgrBC.DataSource = Me.b.getTableProcedure_CoThamSo("LOADDS_QUYTLV_DOANVIEN", SqlParam)
+    End Sub
+
+    Public Sub LoadDSBinhBau()
+        Me.b = New clsBChamLoDoanVien
+        Dim nam As String
+        nam = CDate(Me.dtpBB.Value).Year.ToString
+        obj.THANG = nam
+        Dim SqlParam As SqlParameter() = {New SqlParameter("@NAM", SqlDbType.Text)}
+        SqlParam(0).Value = obj.THANG
+        Me.dgrBC.DataSource = Me.b.getTableProcedure_CoThamSo("LOADDS_BINHBAU_DOANVIEN", SqlParam)
+    End Sub
+
+    Public Sub LayDL()
+        Me.b = New clsBChamLoDoanVien
+        Me.dgrBC.DataSource = Me.b.getTableProcedure("LAYDL_QUYTLV_DOANVIEN")
+        If Me.dgrBC.Rows.Count <= 0 Then
+            MessageBox.Show("Không Có Dữ Liệu", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            Exit Sub
+        Else
+            LoadGridView_TLV()
+        End If
+    End Sub
+
+    Private Sub LoadGridView_TH()
+        Dim i As Integer
+        For i = 0 To dgrBC.DisplayLayout.Bands(0).Columns.Count - 1
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellActivation = Activation.NoEdit
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextHAlign = Infragistics.Win.HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextVAlign = Infragistics.Win.VAlign.Middle
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextHAlign = HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextVAlign = VAlign.Middle
+        Next
+        Me.dgrBC.DisplayLayout.Bands(0).Override.CellClickAction = CellClickAction.RowSelect
+        Me.dgrBC.DisplayLayout.Override.AllowColSwapping = AllowColSwapping.NotAllowed
+        Me.dgrBC.DisplayLayout.Override.AllowColMoving = AllowColMoving.NotAllowed
+        Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.AllRowsInBand)
+
+        Me.dgrBC.DisplayLayout.Override.HeaderClickAction = HeaderClickAction.Select
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("STT").Header.Caption = "編號" & ChrW(10) & "STT"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ten").Header.Caption = "姓名" & ChrW(10) & "Họ và tên"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DV_MA").Header.Caption = "单位" & ChrW(10) & "Đơn vị"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ma").Header.Caption = "工号" & ChrW(10) & "Số thẻ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOQD").Header.Caption = "決定號" & ChrW(10) & "Số QĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DT_Ten").Header.Caption = "民族" & ChrW(10) & "Dân tộc"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nam").Header.Caption = "男" & ChrW(10) & "Nam"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nữ").Header.Caption = "女" & ChrW(10) & "Nữ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngaysinh").Header.Caption = "生日" & ChrW(10) & "Ngày sinh"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CVU_Ten").Header.Caption = "公司职务" & ChrW(10) & "Chức vụ Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_CHUCVUDOAN").Header.Caption = "工团职务" & ChrW(10) & "Chức vụ CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngayvao").Header.Caption = "进厂日" & ChrW(10) & "Ngày vào Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_NGAYKHD").Header.Caption = "签合同日" & ChrW(10) & "Ngày ký HĐLĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_NGAYVAODOAN").Header.Caption = "加入團員日" & ChrW(10) & "Ngày vào CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOTIEN").Header.Caption = "拜访款项" & ChrW(10) & "Số Tiền Thăm Hỏi"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_THANGNAM").Header.Caption = "月" & ChrW(10) & "Tháng"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_LYDO").Header.Caption = "拜访原因" & ChrW(10) & "Lý Do Thăm Hỏi"
+
+        Dim band As UltraGridBand = Me.dgrBC.DisplayLayout.Bands.Item(0)
+        band.Layout.Override.FilterUIType = FilterUIType.FilterRow
+        band.Layout.Override.FilterEvaluationTrigger = FilterEvaluationTrigger.OnCellValueChange
+        band.Layout.Override.FilterOperatorLocation = FilterOperatorLocation.WithOperand
+        band.Layout.Override.FilterOperatorDefaultValue = FilterOperatorDefaultValue.StartsWith
+        band.Layout.Override.FilterClearButtonLocation = FilterClearButtonLocation.RowAndCell
+        band.Layout.Override.FilterRowAppearance.BackColor = Color.LightYellow
+        band.Layout.Override.FilterRowPrompt = "Nhấn chuột vào đây để lọc dữ liệu..."
+        band.Layout.Override.FilterRowPromptAppearance.BackColorAlpha = Alpha.Opaque
+        band.Layout.Override.SpecialRowSeparator = SpecialRowSeparator.FilterRow
+        band.Layout.Override.SpecialRowSeparatorAppearance.BackColor = Color.FromArgb(233, 242, 199)
+        band.Layout.Override.RowSizing = RowSizing.AutoFree
+        band.Layout.Override.CellMultiLine = DefaultableBoolean.True
+        band.ColHeaderLines = 2
+
+        Dim columnToSummarize As UltraGridColumn = band.Layout.Bands(0).Columns(3)
+        band.Layout.Bands(0).Summaries.Clear()
+        Dim summary As SummarySettings = band.Layout.Bands(0).Summaries.Add("Count", SummaryType.Count, columnToSummarize)
+        summary.Appearance.TextHAlign = HAlign.Right
+        band.Layout.Override.SummaryDisplayArea = SummaryDisplayAreas.BottomFixed
+        band.SummaryFooterCaption = "Tổng số: "
+        band = Nothing
+    End Sub
+
+    Private Sub LoadGridView_HC()
+        Dim i As Integer
+        For i = 0 To dgrBC.DisplayLayout.Bands(0).Columns.Count - 1
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellActivation = Activation.NoEdit
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextHAlign = Infragistics.Win.HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextVAlign = Infragistics.Win.VAlign.Middle
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextHAlign = HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextVAlign = VAlign.Middle
+        Next
+        Me.dgrBC.DisplayLayout.Bands(0).Override.CellClickAction = CellClickAction.RowSelect
+        Me.dgrBC.DisplayLayout.Override.AllowColSwapping = AllowColSwapping.NotAllowed
+        Me.dgrBC.DisplayLayout.Override.AllowColMoving = AllowColMoving.NotAllowed
+        Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.AllRowsInBand)
+
+        Me.dgrBC.DisplayLayout.Override.HeaderClickAction = HeaderClickAction.Select
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("STT").Header.Caption = "編號" & ChrW(10) & "STT"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ten").Header.Caption = "姓名" & ChrW(10) & "Họ và tên"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DV_MA").Header.Caption = "单位" & ChrW(10) & "Đơn vị"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ma").Header.Caption = "工号" & ChrW(10) & "Số thẻ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOQD").Header.Caption = "決定號" & ChrW(10) & "Số QĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DT_Ten").Header.Caption = "民族" & ChrW(10) & "Dân tộc"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nam").Header.Caption = "男" & ChrW(10) & "Nam"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nữ").Header.Caption = "女" & ChrW(10) & "Nữ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngaysinh").Header.Caption = "生日" & ChrW(10) & "Ngày sinh"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CVU_Ten").Header.Caption = "公司职务" & ChrW(10) & "Chức vụ Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_CHUCVUDOAN").Header.Caption = "工团职务" & ChrW(10) & "Chức vụ CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngayvao").Header.Caption = "进厂日" & ChrW(10) & "Ngày vào Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_NGAYKHD").Header.Caption = "签合同日" & ChrW(10) & "Ngày ký HĐLĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_NGAYVAODOAN").Header.Caption = "加入團員日" & ChrW(10) & "Ngày vào CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NGHEO").Header.Caption = "穷" & ChrW(10) & "Nghèo"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CANNGHEO").Header.Caption = "穷近" & ChrW(10) & "Cận Nghèo"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_THANGNAM").Header.Caption = "年" & ChrW(10) & "Năm"
+
+        Dim band As UltraGridBand = Me.dgrBC.DisplayLayout.Bands.Item(0)
+        band.Layout.Override.FilterUIType = FilterUIType.FilterRow
+        band.Layout.Override.FilterEvaluationTrigger = FilterEvaluationTrigger.OnCellValueChange
+        band.Layout.Override.FilterOperatorLocation = FilterOperatorLocation.WithOperand
+        band.Layout.Override.FilterOperatorDefaultValue = FilterOperatorDefaultValue.StartsWith
+        band.Layout.Override.FilterClearButtonLocation = FilterClearButtonLocation.RowAndCell
+        band.Layout.Override.FilterRowAppearance.BackColor = Color.LightYellow
+        band.Layout.Override.FilterRowPrompt = "Nhấn chuột vào đây để lọc dữ liệu..."
+        band.Layout.Override.FilterRowPromptAppearance.BackColorAlpha = Alpha.Opaque
+        band.Layout.Override.SpecialRowSeparator = SpecialRowSeparator.FilterRow
+        band.Layout.Override.SpecialRowSeparatorAppearance.BackColor = Color.FromArgb(233, 242, 199)
+        band.Layout.Override.RowSizing = RowSizing.AutoFree
+        band.Layout.Override.CellMultiLine = DefaultableBoolean.True
+        band.ColHeaderLines = 2
+
+        Dim columnToSummarize As UltraGridColumn = band.Layout.Bands(0).Columns(3)
+        band.Layout.Bands(0).Summaries.Clear()
+        Dim summary As SummarySettings = band.Layout.Bands(0).Summaries.Add("Count", SummaryType.Count, columnToSummarize)
+        summary.Appearance.TextHAlign = HAlign.Right
+        band.Layout.Override.SummaryDisplayArea = SummaryDisplayAreas.BottomFixed
+        band.SummaryFooterCaption = "Tổng số: "
+        band = Nothing
+    End Sub
+
+    Private Sub LoadGridView_TLV()
+        Dim i As Integer
+        For i = 0 To dgrBC.DisplayLayout.Bands(0).Columns.Count - 1
+            If i <> 1 Then
+                Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellActivation = Activation.NoEdit
+            End If
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextHAlign = Infragistics.Win.HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextVAlign = Infragistics.Win.VAlign.Middle
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextHAlign = HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextVAlign = VAlign.Middle
+        Next
+
+        Me.dgrBC.DisplayLayout.Bands(0).Override.CellClickAction = CellClickAction.Edit
+
+        Me.dgrBC.DisplayLayout.Override.AllowColSwapping = AllowColSwapping.NotAllowed
+        Me.dgrBC.DisplayLayout.Override.AllowColMoving = AllowColMoving.NotAllowed
+        'Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.AllRowsInBand)
+        Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.None)
+
+        Me.dgrBC.DisplayLayout.Override.HeaderClickAction = HeaderClickAction.Select
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("STT").Header.Caption = "編號" & ChrW(10) & "STT"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("STT").Width = 50
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("1").Header.Caption = ""
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ten").Header.Caption = "姓名" & ChrW(10) & "Họ và tên"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ten").Width = 150
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DV_MA").Header.Caption = "单位" & ChrW(10) & "Đơn vị"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DV_MA").Width = 80
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ma").Header.Caption = "工号" & ChrW(10) & "Số thẻ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOQD").Header.Caption = "決定號" & ChrW(10) & "Số QĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DT_Ten").Header.Caption = "民族" & ChrW(10) & "Dân tộc"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nam").Header.Caption = "男" & ChrW(10) & "Nam"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nữ").Header.Caption = "女" & ChrW(10) & "Nữ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngaysinh").Header.Caption = "生日" & ChrW(10) & "Ngày sinh"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CVU_Ten").Header.Caption = "公司职务" & ChrW(10) & "Chức vụ Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_CHUCVUDOAN").Header.Caption = "工团职务" & ChrW(10) & "Chức vụ CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngayvao").Header.Caption = "进厂日" & ChrW(10) & "Ngày vào Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_NGAYKHD").Header.Caption = "签合同日" & ChrW(10) & "Ngày ký HĐLĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_NGAYVAODOAN").Header.Caption = "加入團員日" & ChrW(10) & "Ngày vào CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOTIEN").Header.Caption = "款项分派" & ChrW(10) & "Số Tiền Đóng Góp"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_THANGNAM").Header.Caption = "年" & ChrW(10) & "Năm"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_GHICHU").Header.Caption = "备注" & ChrW(10) & "Ghi Chú"
+
+        Dim band As UltraGridBand = Me.dgrBC.DisplayLayout.Bands.Item(0)
+        band.Layout.Override.FilterUIType = FilterUIType.FilterRow
+        band.Layout.Override.FilterEvaluationTrigger = FilterEvaluationTrigger.OnCellValueChange
+        band.Layout.Override.FilterOperatorLocation = FilterOperatorLocation.WithOperand
+        band.Layout.Override.FilterOperatorDefaultValue = FilterOperatorDefaultValue.StartsWith
+        band.Layout.Override.FilterClearButtonLocation = FilterClearButtonLocation.RowAndCell
+        band.Layout.Override.FilterRowAppearance.BackColor = Color.LightYellow
+        band.Layout.Override.FilterRowPrompt = "Nhấn chuột vào đây để lọc dữ liệu..."
+        band.Layout.Override.FilterRowPromptAppearance.BackColorAlpha = Alpha.Opaque
+        band.Layout.Override.SpecialRowSeparator = SpecialRowSeparator.FilterRow
+        band.Layout.Override.SpecialRowSeparatorAppearance.BackColor = Color.FromArgb(233, 242, 199)
+        band.Layout.Override.RowSizing = RowSizing.AutoFree
+        band.Layout.Override.CellMultiLine = DefaultableBoolean.True
+        band.ColHeaderLines = 2
+
+        Dim columnToSummarize As UltraGridColumn = band.Layout.Bands(0).Columns(3)
+        band.Layout.Bands(0).Summaries.Clear()
+        Dim summary As SummarySettings = band.Layout.Bands(0).Summaries.Add("Count", SummaryType.Count, columnToSummarize)
+        summary.Appearance.TextHAlign = HAlign.Right
+        band.Layout.Override.SummaryDisplayArea = SummaryDisplayAreas.BottomFixed
+        band.SummaryFooterCaption = "Tổng số: "
+        band = Nothing
+    End Sub
+
+    Private Sub LoadGridView_BB()
+        Dim i As Integer
+        For i = 0 To dgrBC.DisplayLayout.Bands(0).Columns.Count - 1
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellActivation = Activation.NoEdit
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextHAlign = Infragistics.Win.HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).CellAppearance.TextVAlign = Infragistics.Win.VAlign.Middle
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextHAlign = HAlign.Center
+            Me.dgrBC.DisplayLayout.Bands(0).Columns(i).Header.Appearance.TextVAlign = VAlign.Middle
+        Next
+        Me.dgrBC.DisplayLayout.Bands(0).Override.CellClickAction = CellClickAction.RowSelect
+        Me.dgrBC.DisplayLayout.Override.AllowColSwapping = AllowColSwapping.NotAllowed
+        Me.dgrBC.DisplayLayout.Override.AllowColMoving = AllowColMoving.NotAllowed
+        'Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.AllRowsInBand)
+        Me.dgrBC.DisplayLayout.PerformAutoResizeColumns(True, PerformAutoSizeType.None)
+
+        Me.dgrBC.DisplayLayout.Override.HeaderClickAction = HeaderClickAction.Select
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("STT").Header.Caption = "編號" & ChrW(10) & "STT"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ten").Header.Caption = "姓名" & ChrW(10) & "Họ và tên"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DV_MA").Header.Caption = "单位" & ChrW(10) & "Đơn vị"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ma").Header.Caption = "工号" & ChrW(10) & "Số thẻ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_SOQD").Header.Caption = "決定號" & ChrW(10) & "Số QĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("DT_Ten").Header.Caption = "民族" & ChrW(10) & "Dân tộc"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nam").Header.Caption = "男" & ChrW(10) & "Nam"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("Nữ").Header.Caption = "女" & ChrW(10) & "Nữ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngaysinh").Header.Caption = "生日" & ChrW(10) & "Ngày sinh"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CVU_Ten").Header.Caption = "公司职务" & ChrW(10) & "Chức vụ Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_CHUCVUDOAN").Header.Caption = "工团职务" & ChrW(10) & "Chức vụ CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_Ngayvao").Header.Caption = "进厂日" & ChrW(10) & "Ngày vào Cty"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("NV_NGAYKHD").Header.Caption = "签合同日" & ChrW(10) & "Ngày ký HĐLĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("CD_NGAYVAODOAN").Header.Caption = "加入團員日" & ChrW(10) & "Ngày vào CĐ"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T1").Header.Caption = "T1"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T2").Header.Caption = "T2"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T3").Header.Caption = "T3"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T4").Header.Caption = "T4"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T5").Header.Caption = "T5"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T6").Header.Caption = "T6"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T7").Header.Caption = "T7"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T8").Header.Caption = "T8"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T9").Header.Caption = "T9"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T10").Header.Caption = "T10"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T11").Header.Caption = "T11"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("T12").Header.Caption = "T12"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("TCA").Header.Caption = "TC A"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("TCB").Header.Caption = "TC B"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("TCC").Header.Caption = "TC C"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("TCD").Header.Caption = "TC D"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("TCOX").Header.Caption = "TC OX"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("SOTHANGHS").Header.Caption = "月产假数" & ChrW(10) & "SỐ TH HS"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("SONGAYHS").Header.Caption = "日产假数" & ChrW(10) & "SỐ NGÀY HS"
+        Me.dgrBC.DisplayLayout.Bands(0).Columns("SOGIOHS").Header.Caption = "小时产假数" & ChrW(10) & "SỐ GIỜ HS"
+
+        Dim band As UltraGridBand = Me.dgrBC.DisplayLayout.Bands.Item(0)
+        band.Layout.Override.FilterUIType = FilterUIType.FilterRow
+        band.Layout.Override.FilterEvaluationTrigger = FilterEvaluationTrigger.OnCellValueChange
+        band.Layout.Override.FilterOperatorLocation = FilterOperatorLocation.WithOperand
+        band.Layout.Override.FilterOperatorDefaultValue = FilterOperatorDefaultValue.StartsWith
+        band.Layout.Override.FilterClearButtonLocation = FilterClearButtonLocation.RowAndCell
+        band.Layout.Override.FilterRowAppearance.BackColor = Color.LightYellow
+        band.Layout.Override.FilterRowPrompt = "Nhấn chuột vào đây để lọc dữ liệu..."
+        band.Layout.Override.FilterRowPromptAppearance.BackColorAlpha = Alpha.Opaque
+        band.Layout.Override.SpecialRowSeparator = SpecialRowSeparator.FilterRow
+        band.Layout.Override.SpecialRowSeparatorAppearance.BackColor = Color.FromArgb(233, 242, 199)
+        band.Layout.Override.RowSizing = RowSizing.AutoFree
+        band.Layout.Override.CellMultiLine = DefaultableBoolean.True
+        band.ColHeaderLines = 2
+
+        Dim columnToSummarize As UltraGridColumn = band.Layout.Bands(0).Columns(3)
+        band.Layout.Bands(0).Summaries.Clear()
+        Dim summary As SummarySettings = band.Layout.Bands(0).Summaries.Add("Count", SummaryType.Count, columnToSummarize)
+        summary.Appearance.TextHAlign = HAlign.Right
+        band.Layout.Override.SummaryDisplayArea = SummaryDisplayAreas.BottomFixed
+        band.SummaryFooterCaption = "Tổng số: "
+        band = Nothing
+    End Sub
+
+    Public Sub HienDuLieu_TH()
+        Dim activeRow As UltraGridRow = Me.dgrBC.ActiveRow
+        If ((Not activeRow Is Nothing) AndAlso (activeRow.Index <> -1)) Then
+            Me.txtMaNV_TH.Text = activeRow.Cells.Item("NV_Ma").Value.ToString
+            Me.txtTenNV_TH.Text = activeRow.Cells.Item("NV_Ten").Value.ToString
+            Me.txtDV_TH.Text = activeRow.Cells.Item("DV_MA").Value.ToString
+            Me.txtSoTien_TH.Text = activeRow.Cells.Item("CD_SOTIEN").Value.ToString
+            Me.txtLyDo.Text = activeRow.Cells.Item("CD_LYDO").Value.ToString
+        End If
+    End Sub
+
+    Public Sub HienDuLieu_HC()
+        Dim activeRow As UltraGridRow = Me.dgrBC.ActiveRow
+        If ((Not activeRow Is Nothing) AndAlso (activeRow.Index <> -1)) Then
+            Me.txtMaNV_HC.Text = activeRow.Cells.Item("NV_Ma").Value.ToString
+            Me.txtTenNV_HC.Text = activeRow.Cells.Item("NV_Ten").Value.ToString
+            Me.txtDV_HC.Text = activeRow.Cells.Item("DV_MA").Value.ToString
+        End If
+    End Sub
+
+    Public Sub HienDuLieu_TLV()
+        Dim activeRow As UltraGridRow = Me.dgrBC.ActiveRow
+        If ((Not activeRow Is Nothing) AndAlso (activeRow.Index <> -1)) Then
+            Me.txtMaNV_TLV.Text = activeRow.Cells.Item("NV_Ma").Value.ToString
+            Me.txtTenNV_TLV.Text = activeRow.Cells.Item("NV_Ten").Value.ToString
+            Me.txtDV_TLV.Text = activeRow.Cells.Item("DV_MA").Value.ToString
+            Me.txtSoTien_TLV.Text = activeRow.Cells.Item("CD_SOTIEN").Value.ToString
+            Me.txtGhiChu.Text = activeRow.Cells.Item("CD_GHICHU").Value.ToString
+            Dim Tb As DataTable
+            obj.CHONBANG = 4
+            Tb = Me.b.LoadDS(obj)
+            If Tb.Rows.Count > 0 Then
+                Me.txtTongSoDV.Text = Tb.Rows(0).Item("TONGSO").ToString
+                Me.txtTongSoTien.Text = Tb.Rows(0).Item("TONGTIEN").ToString
+            End If
+        End If
+    End Sub
+
+    Public Sub XoaDuLieu_TH()
+        Me.txtMaNV_TH.Text = ""
+        Me.txtTenNV_TH.Text = ""
+        Me.txtDV_TH.Text = ""
+        Me.txtSoTien_TH.Text = ""
+        Me.txtLyDo.Text = ""
+    End Sub
+
+    Public Sub XoaDuLieu_HC()
+        Me.txtMaNV_HC.Text = ""
+        Me.txtTenNV_HC.Text = ""
+        Me.txtDV_HC.Text = ""
+    End Sub
+
+    Public Sub XoaDuLieu_TLV()
+        Me.txtMaNV_TLV.Text = ""
+        Me.txtTenNV_TLV.Text = ""
+        Me.txtDV_TLV.Text = ""
+        Me.txtSoTien_TLV.Text = ""
+        Me.txtGhiChu.Text = ""
+        Me.txtTongSoDV.Text = ""
+        Me.txtTongSoTien.Text = ""
+    End Sub
+
+    Private Sub dgrBC_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles dgrBC.Click
+        Select Case UltraTabControl1.SelectedTab.Index
+            Case 0
+                HienDuLieu_TH()
+            Case 1
+                HienDuLieu_HC()
+            Case 2
+                HienDuLieu_TLV()
+        End Select
+    End Sub
+
+    Private Sub dgrBC_DoubleClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles dgrBC.DoubleClick
+        Select Case UltraTabControl1.SelectedTab.Index
+            Case 0
+                XoaDuLieu_TH()
+            Case 1
+                XoaDuLieu_HC()
+            Case 2
+                XoaDuLieu_TLV()
+        End Select
+    End Sub
+
+    Private Sub UltraTabControl1_SelectedTabChanged(ByVal sender As System.Object, ByVal e As Infragistics.Win.UltraWinTabControl.SelectedTabChangedEventArgs) Handles UltraTabControl1.SelectedTabChanged
+        Select Case UltraTabControl1.SelectedTab.Index
+            Case 0
+                XoaDuLieu_TH()
+                Me.dgrBC.DataSource = Nothing
+                btnLuu.Visible = True
+                Me.btnLayDL.Visible = False
+                Me.btnNhom.Visible = False
+                Me.btnToanBo.Visible = False
+                Me.dtpThamHoi.Value = Date.Now
+            Case 1
+                XoaDuLieu_HC()
+                Me.dgrBC.DataSource = Nothing
+                btnLuu.Visible = True
+                Me.btnLayDL.Visible = False
+                Me.btnNhom.Visible = False
+                Me.btnToanBo.Visible = False
+                Me.dtpHoanCanh.Value = Date.Now
+            Case 2
+                XoaDuLieu_TLV()
+                Me.dgrBC.DataSource = Nothing
+                btnLuu.Visible = True
+                Me.btnLayDL.Visible = True
+                Me.btnNhom.Visible = True
+                Me.btnToanBo.Visible = True
+                Me.dtpTLV.Value = Date.Now
+            Case 3
+                Me.dgrBC.DataSource = Nothing
+                btnLuu.Visible = False
+                Me.btnLayDL.Visible = False
+                Me.btnNhom.Visible = False
+                Me.btnToanBo.Visible = False
+                Me.dtpBB.Value = Date.Now
+        End Select
+    End Sub
+
+    Private Sub txtSoTien_TH_KeyPress(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyPressEventArgs) Handles txtSoTien_TH.KeyPress
+        If Convert.ToInt32(e.KeyChar) <> 8 And Convert.ToInt32(e.KeyChar) <> 46 Then
+            If Not Information.IsNumeric(e.KeyChar) Then
+                e.KeyChar = ""
+                MessageBox.Show("Vui Lòng Không Nhập Ký Tự!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+                Exit Sub
+            End If
+        End If
+    End Sub
+
+    Private Sub txtSoTien_TLV_KeyPress(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyPressEventArgs) Handles txtSoTien_TLV.KeyPress
+        If Convert.ToInt32(e.KeyChar) <> 8 And Convert.ToInt32(e.KeyChar) <> 46 Then
+            If Not Information.IsNumeric(e.KeyChar) Then
+                e.KeyChar = ""
+                MessageBox.Show("Vui Lòng Không Nhập Ký Tự!", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+                Exit Sub
+            End If
+        End If
+    End Sub
+
+    Private Sub txtMaNV_TH_KeyUp(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyEventArgs) Handles txtMaNV_TH.KeyUp
+        If txtMaNV_TH.TextLength > 5 Then
+            MessageBox.Show("Vui Lòng Nhập Mã Nhân Viên Gồm 5 Ký Tự", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            txtMaNV_TH.Text = ""
+        End If
+        If txtMaNV_TH.TextLength = 5 Then
+            Dim Table As DataTable
+            obj.MANV = Me.txtMaNV_TH.Text
+            Me.b = New clsBChamLoDoanVien
+            Dim SqlParam As SqlParameter() = {New SqlParameter("@NV_MA", SqlDbType.Text)}
+            SqlParam(0).Value = obj.MANV
+            Table = Me.b.getTableProcedure_CoThamSo("SP_LOAD_DOANVIEN_THEOMA", SqlParam)
+            If Not Table Is Nothing Then
+                If Table.Rows.Count > 0 Then
+                    Me.txtMaNV_TH.Text = Table.Rows(0).Item("NV_Ma").ToString
+                    Me.txtTenNV_TH.Text = Table.Rows(0).Item("NV_Ten").ToString
+                    Me.txtDV_TH.Text = Table.Rows(0).Item("DV_MA").ToString
+                Else
+                    MessageBox.Show("Không Tìm Thấy Số Thẻ", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                    XoaDuLieu_TH()
+                    Exit Sub
+                End If
+            End If
+        End If
+        If txtMaNV_TH.TextLength = 0 Then
+            XoaDuLieu_TH()
+            LoadDSThamHoi()
+            LoadGridView_TH()
+        End If
+    End Sub
+
+    Private Sub txtMaNV_HC_KeyUp(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyEventArgs) Handles txtMaNV_HC.KeyUp
+        If txtMaNV_HC.TextLength > 5 Then
+            MessageBox.Show("Vui Lòng Nhập Mã Nhân Viên Gồm 5 Ký Tự", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            txtMaNV_HC.Text = ""
+        End If
+        If txtMaNV_HC.TextLength = 5 Then
+            Dim Table As DataTable
+            obj.MANV = Me.txtMaNV_HC.Text
+            Me.b = New clsBChamLoDoanVien
+            Dim SqlParam As SqlParameter() = {New SqlParameter("@NV_MA", SqlDbType.Text)}
+            SqlParam(0).Value = obj.MANV
+            Table = Me.b.getTableProcedure_CoThamSo("SP_LOAD_DOANVIEN_THEOMA", SqlParam)
+            If Not Table Is Nothing Then
+                If Table.Rows.Count > 0 Then
+                    Me.txtMaNV_HC.Text = Table.Rows(0).Item("NV_Ma").ToString
+                    Me.txtTenNV_HC.Text = Table.Rows(0).Item("NV_Ten").ToString
+                    Me.txtDV_HC.Text = Table.Rows(0).Item("DV_MA").ToString
+                Else
+                    MessageBox.Show("Không Tìm Thấy Số Thẻ", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                    XoaDuLieu_HC()
+                    Exit Sub
+                End If
+            End If
+        End If
+        If txtMaNV_HC.TextLength = 0 Then
+            XoaDuLieu_HC()
+            LoadDSHoanCanh()
+            LoadGridView_HC()
+        End If
+    End Sub
+
+    Private Sub txtMaNV_TLV_KeyUp(ByVal sender As System.Object, ByVal e As System.Windows.Forms.KeyEventArgs) Handles txtMaNV_TLV.KeyUp
+        If txtMaNV_TLV.TextLength > 5 Then
+            MessageBox.Show("Vui Lòng Nhập Mã Nhân Viên Gồm 5 Ký Tự", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            txtMaNV_TLV.Text = ""
+        End If
+        If txtMaNV_TLV.TextLength = 5 Then
+            Dim Table As DataTable
+            obj.MANV = Me.txtMaNV_TLV.Text
+            Me.b = New clsBChamLoDoanVien
+            Dim SqlParam As SqlParameter() = {New SqlParameter("@NV_MA", SqlDbType.Text)}
+            SqlParam(0).Value = obj.MANV
+            Table = Me.b.getTableProcedure_CoThamSo("SP_LOAD_DOANVIEN_THEOMA", SqlParam)
+            If Not Table Is Nothing Then
+                If Table.Rows.Count > 0 Then
+                    Me.txtMaNV_TLV.Text = Table.Rows(0).Item("NV_Ma").ToString
+                    Me.txtTenNV_TLV.Text = Table.Rows(0).Item("NV_Ten").ToString
+                    Me.txtDV_TLV.Text = Table.Rows(0).Item("DV_MA").ToString
+                Else
+                    MessageBox.Show("Không Tìm Thấy Số Thẻ", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                    XoaDuLieu_TLV()
+                    Exit Sub
+                End If
+            End If
+        End If
+        If txtMaNV_TLV.TextLength = 0 Then
+            XoaDuLieu_TLV()
+            LoadDSQuyTLV()
+            LoadGridView_TLV()
+        End If
+    End Sub
+
+    Private Sub btnLayDL_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnLayDL.Activate
+        Me.dgrBC.DataSource = Nothing
+        LayDL()
+        btnNhom.Enabled = True
+        btnToanBo.Enabled = True
+    End Sub
+
+    Private Sub btnNhom_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnNhom.Activate
+        Me.dgrBC.UpdateData()
+        Dim frm As New frmTienTLV
+        frm.ShowDialog()
+        If frm.flag = True Then
+            Dim i As Integer = 0
+            While i <= Me.dgrBC.Rows.Count - 1
+                If Me.dgrBC.Rows(i).Cells(1).Value = True Then
+                    obj.CHONBANG = 3
+                    obj.MANV = Me.dgrBC.Rows(i).Cells("NV_Ma").Value.ToString
+                    obj.THANG = CDate(Me.dtpTLV.Value).Year.ToString
+                    obj.SOTIEN = frm.TienTVL
+                    obj.GHICHU = Me.txtGhiChu.Text
+                    Me.b = New clsBChamLoDoanVien
+                    Table = Me.b.LoadDS(obj)
+                    If Table.Rows.Count > 0 Then
+                        Me.b.UpdateInfo(obj)
+                    Else
+                        Me.b.InsertInfo(obj)
+                    End If
+                End If
+                i = i + 1
+            End While
+            MessageBox.Show("Lưu Thành Công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            XoaDuLieu_TLV()
+            LayDL()
+            LoadGridView_TLV()
+        End If
+    End Sub
+
+    Private Sub btnToanBo_Activate(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnToanBo.Activate
+        Me.dgrBC.UpdateData()
+        Dim frm As New frmTienTLV
+        frm.ShowDialog()
+        If frm.flag = True Then
+            Dim i As Integer = 0
+            While i <= Me.dgrBC.Rows.Count - 1
+                obj.CHONBANG = 3
+                obj.MANV = Me.dgrBC.Rows(i).Cells("NV_Ma").Value.ToString
+                obj.THANG = CDate(Me.dtpTLV.Value).Year.ToString
+                obj.SOTIEN = frm.TienTVL
+                obj.GHICHU = Me.txtGhiChu.Text
+                Me.b = New clsBChamLoDoanVien
+                Table = Me.b.LoadDS(obj)
+                If Table.Rows.Count > 0 Then
+                    Me.b.UpdateInfo(obj)
+                Else
+                    Me.b.InsertInfo(obj)
+                End If
+                i = i + 1
+            End While
+            MessageBox.Show("Lưu Thành Công", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            XoaDuLieu_TLV()
+            LayDL()
+            LoadGridView_TLV()
+        End If
+    End Sub
+End Class

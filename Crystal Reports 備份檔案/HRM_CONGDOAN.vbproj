@@ -1,0 +1,560 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6A0D7C7C-D863-42A9-9C4D-CF2589B67979}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>HRM_CONGDOAN.My.MyApplication</StartupObject>
+    <RootNamespace>HRM_CONGDOAN</RootNamespace>
+    <AssemblyName>HRM_CONGDOAN</AssemblyName>
+    <MyType>WindowsForms</MyType>
+    <ApplicationIcon>Huy-hieu-moi-CDVN-trong-suot.ico</ApplicationIcon>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <SourceAnalysisOverrideSettingsFile>C:\Users\welcome\AppData\Roaming\ICSharpCode/SharpDevelop3.0\Settings.SourceAnalysis</SourceAnalysisOverrideSettingsFile>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>HRM_CONGDOAN.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <WarningLevel>0</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>HRM_CONGDOAN.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <WarningLevel>0</WarningLevel>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="adodb, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="AxInterop.MSCommLib, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Weighing\Weighing\bin\Debug\AxInterop.MSCommLib.dll</HintPath>
+    </Reference>
+    <Reference Include="CollapsibleSplitter, Version=1.3.0.0, Culture=neutral" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Documents.Core.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Documents.Excel.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Documents.IO.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Documents.Reports.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Documents.Word.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Math.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Shared.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb" />
+    <Reference Include="Infragistics2.Win.AppStylistSupport.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.Misc.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb" />
+    <Reference Include="Infragistics2.Win.SupportDialogs.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraGauge.v11.1.Design, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinEditors.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinExplorerBar.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinGrid.DocumentExport.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinGrid.ExcelExport.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinGrid.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinGrid.WordWriter.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinListView.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinPrintPreviewDialog.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinSchedule.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinTabbedMdi.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinTabControl.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinToolbars.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.UltraWinTree.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL" />
+    <Reference Include="Infragistics2.Win.v11.1, Version=11.1.20111.1003, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb" />
+    <Reference Include="Joaqs.UI, Version=1.0.1300.27254, Culture=neutral" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Word, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Microsoft.Office.Tools.Excel, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Vbe.Interop, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Microsoft.Vbe.Interop.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualC" />
+    <Reference Include="MSCommLib, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MSCommLib.dll</HintPath>
+    </Reference>
+    <Reference Include="office, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\office.dll</HintPath>
+    </Reference>
+    <Reference Include="SandBar, Version=1.0.13.0, Culture=neutral, PublicKeyToken=75b7ec17dd7c14c3" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="XPCommonControls, Version=2.0.2.37967, Culture=neutral, PublicKeyToken=825f5955c0dc55e8">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\XPCommonControls.DLL</HintPath>
+    </Reference>
+    <Reference Include="XPExplorerBar, Version=1.2.0.0, Culture=neutral, PublicKeyToken=c6a38b864d7ad1d3">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Documents and Settings\admin\Desktop\New Folder\Thong Ke Gio Cong Khac Thuong Va Gio Cong (Report9 and Excel)\bin\Debug\XPExplorerBar.DLL</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Chuc Nang\Cap Nhat Ho So Doan Vien\clsBCapNhatHoSoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cap Nhat Ho So Doan Vien\clsDCapNhatHoSoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cap Nhat Ho So Doan Vien\frmCapNhatHoSoDoanVien.Designer.vb">
+      <DependentUpon>frmCapNhatHoSoDoanVien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Cap Nhat Ho So Doan Vien\frmCapNhatHoSoDoanVien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Cap Nhat Ho So Doan Vien\objCapNhatHoSoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\clsBChamLoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\clsDChamLoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\frmChamLoDoanVien.Designer.vb">
+      <DependentUpon>frmChamLoDoanVien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\frmChamLoDoanVien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\objChamLoDoanVien.vb" />
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\Tien Quy Tam Long Vang\frmTienTLV.Designer.vb">
+      <DependentUpon>frmTienTLV.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\Tien Quy Tam Long Vang\frmTienTLV.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\Tien Tham Hoi Doan Vien\frmTienTHDV.Designer.vb">
+      <DependentUpon>frmTienTHDV.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Cham Lo Doan Vien\Tien Tham Hoi Doan Vien\frmTienTHDV.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Con doan vien hoc gioi\frmConDoanVienHocGioi.Designer.vb">
+      <DependentUpon>frmConDoanVienHocGioi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Con doan vien hoc gioi\frmConDoanVienHocGioi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Con doan vien hoc gioi\objConDoanVienHocGioi.vb" />
+    <Compile Include="Chuc Nang\Ho tro trung thu\frmHoTroTrungThu.Designer.vb">
+      <DependentUpon>frmHoTroTrungThu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Ho tro trung thu\frmHoTroTrungThu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Ho tro trung thu\objHoTroTrungThu.vb" />
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\clsBKhenThuongDoanVien.vb" />
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\clsDKhenThuongDoanVien.vb" />
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\ExportExcel.vb" />
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\frmKhenThuongDoanVien.Designer.vb">
+      <DependentUpon>frmKhenThuongDoanVien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\frmKhenThuongDoanVien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Khen Thuong Doan Vien\objKhenThuongDoanVien.vb" />
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\clsBKetNapDoanVienMoi.vb" />
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\clsDKetNapDoanVienMoi.vb" />
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\clsObjKetNapDoanVienMoi.vb" />
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmKetNapDoanVienMoi.Designer.vb">
+      <DependentUpon>frmKetNapDoanVienMoi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmKetNapDoanVienMoi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmWaitingKetNapDoanVien.Designer.vb">
+      <DependentUpon>frmWaitingKetNapDoanVien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmWaitingKetNapDoanVien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Kỷ Luật Đoàn Viên\clsBKyLuatDoanVien.vb" />
+    <Compile Include="Chuc Nang\Kỷ Luật Đoàn Viên\clsDKyLuatDoanVien.vb" />
+    <Compile Include="Chuc Nang\Kỷ Luật Đoàn Viên\clsObjKyLuatDoanVien.vb" />
+    <Compile Include="Chuc Nang\Kỷ Luật Đoàn Viên\frmKyLuatDoanVien.Designer.vb">
+      <DependentUpon>frmKyLuatDoanVien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Kỷ Luật Đoàn Viên\frmKyLuatDoanVien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\clsBLapDSDoanPhi.vb" />
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\clsDLapDSDoanPhi.vb" />
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\frmLapDSDoanPhi.Designer.vb">
+      <DependentUpon>frmLapDSDoanPhi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\frmLapDSDoanPhi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\objLapDSDoanPhi.vb" />
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\Tien Doan Phi-Thu Khac\frmTienDoanPhi_ThuKhac.Designer.vb">
+      <DependentUpon>frmTienDoanPhi_ThuKhac.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Chuc Nang\Lap Danh Sach Doan Phi\Tien Doan Phi-Thu Khac\frmTienDoanPhi_ThuKhac.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="clsBMain.vb" />
+    <Compile Include="clsDMain.vb" />
+    <Compile Include="ClsSecurity.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DAL\DALSQL.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DAL\mError.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Danhmuc\Moi quan he hon nhan con cai\clsBQuanHeCongDoan.vb" />
+    <Compile Include="Danhmuc\Moi quan he hon nhan con cai\clsDQuanHeCongDoan.vb" />
+    <Compile Include="Danhmuc\Moi quan he hon nhan con cai\frmQuanHeCongDoan.Designer.vb">
+      <DependentUpon>frmQuanHeCongDoan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Danhmuc\Moi quan he hon nhan con cai\frmQuanHeCongDoan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Danhmuc\Moi quan he hon nhan con cai\objQuanHeCongDoan.vb" />
+    <Compile Include="MyResource.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MyResource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="objMain.vb" />
+    <Compile Include="Report\clsReportStatus.vb" />
+    <Compile Include="FrmConnectDB.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainMain.Designer.vb">
+      <DependentUpon>frmMainMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAIN.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MOD\ModDataBase.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="objBase.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\clsLanguage.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\Grid\clsTformatGrid.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\Grid\objPropertys.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\Grid\typeControl.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\Parameter\DParams.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SYS\Status\frmStatus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SYS\Tools\clsTools.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Thong Ke\Bao Cao Hoat Dong CD\clsBBCHDCongDoan.vb" />
+    <Compile Include="Thong Ke\Bao Cao Hoat Dong CD\clsDBCHDCongDoan.vb" />
+    <Compile Include="Thong Ke\Bao Cao Hoat Dong CD\frmBCHDCongDoan.Designer.vb">
+      <DependentUpon>frmBCHDCongDoan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Thong Ke\Bao Cao Hoat Dong CD\frmBCHDCongDoan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thong Ke\Bao Cao Hoat Dong CD\objBCHDCongDoan.vb" />
+    <Compile Include="Thong Ke\DanhSachTangQuaSinhNhat\clsB_DSNQSN.vb" />
+    <Compile Include="Thong Ke\DanhSachTangQuaSinhNhat\clsD_DSNQSN.vb" />
+    <Compile Include="Thong Ke\DanhSachTangQuaSinhNhat\frmDSNQSN.Designer.vb">
+      <DependentUpon>frmDSNQSN.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Thong Ke\DanhSachTangQuaSinhNhat\frmDSNQSN.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thong Ke\DanhSachTangQuaSinhNhat\obj_DSNQSN.vb" />
+    <Compile Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\clsBLocDanhSachBanChapHanh.vb" />
+    <Compile Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\clsDLocDanhSachBanChapHanh.vb" />
+    <Compile Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\clsObjLocDanhSachBanChapHanh.vb" />
+    <Compile Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\frmLocDanhSachBanChapHanh.Designer.vb">
+      <DependentUpon>frmLocDanhSachBanChapHanh.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\frmLocDanhSachBanChapHanh.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thong Ke\LocDanhSachDoanVien\clsB_DSDV.vb" />
+    <Compile Include="Thong Ke\LocDanhSachDoanVien\clsD_DSDV.vb" />
+    <Compile Include="Thong Ke\LocDanhSachDoanVien\frmDSDV.Designer.vb">
+      <DependentUpon>frmDSDV.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Thong Ke\LocDanhSachDoanVien\frmDSDV.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thong Ke\LocDanhSachDoanVien\obj_DSDV.vb" />
+    <Compile Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\clsBMoiQuanHeHonNhanConCai.vb" />
+    <Compile Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\clsDMoiQuanHeHonNhanConCai.vb" />
+    <Compile Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\clsObjMoiQuanHeHonNhanConCai.vb" />
+    <Compile Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\frmMoiQuanHeHonNhanConCai.Designer.vb">
+      <DependentUpon>frmMoiQuanHeHonNhanConCai.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\frmMoiQuanHeHonNhanConCai.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Chuc Nang\Cap Nhat Ho So Doan Vien\frmCapNhatHoSoDoanVien.resx">
+      <DependentUpon>frmCapNhatHoSoDoanVien.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Cham Lo Doan Vien\frmChamLoDoanVien.resx">
+      <DependentUpon>frmChamLoDoanVien.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Cham Lo Doan Vien\Tien Quy Tam Long Vang\frmTienTLV.resx">
+      <DependentUpon>frmTienTLV.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Cham Lo Doan Vien\Tien Tham Hoi Doan Vien\frmTienTHDV.resx">
+      <DependentUpon>frmTienTHDV.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Con doan vien hoc gioi\frmConDoanVienHocGioi.resx">
+      <DependentUpon>frmConDoanVienHocGioi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Ho tro trung thu\frmHoTroTrungThu.resx">
+      <DependentUpon>frmHoTroTrungThu.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Khen Thuong Doan Vien\frmKhenThuongDoanVien.resx">
+      <DependentUpon>frmKhenThuongDoanVien.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmKetNapDoanVienMoi.resx">
+      <DependentUpon>frmKetNapDoanVienMoi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Kết Nạp Đoàn Viên Mới\frmWaitingKetNapDoanVien.resx">
+      <DependentUpon>frmWaitingKetNapDoanVien.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Kỷ Luật Đoàn Viên\frmKyLuatDoanVien.resx">
+      <DependentUpon>frmKyLuatDoanVien.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Lap Danh Sach Doan Phi\frmLapDSDoanPhi.resx">
+      <DependentUpon>frmLapDSDoanPhi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chuc Nang\Lap Danh Sach Doan Phi\Tien Doan Phi-Thu Khac\frmTienDoanPhi_ThuKhac.resx">
+      <DependentUpon>frmTienDoanPhi_ThuKhac.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Danhmuc\Moi quan he hon nhan con cai\frmQuanHeCongDoan.resx">
+      <DependentUpon>frmQuanHeCongDoan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="MyResource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyResource.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConnectDB.resx">
+      <DependentUpon>FrmConnectDB.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMainMain.resx">
+      <DependentUpon>frmMainMain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <SubType>Designer</SubType>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SYS\Status\frmStatus.resx">
+      <DependentUpon>frmStatus.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thong Ke\Bao Cao Hoat Dong CD\frmBCHDCongDoan.resx">
+      <DependentUpon>frmBCHDCongDoan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thong Ke\DanhSachTangQuaSinhNhat\frmDSNQSN.resx">
+      <DependentUpon>frmDSNQSN.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thong Ke\Loc Danh Sach Ban Chap Hanh Theo Tung Nhiem Ky\frmLocDanhSachBanChapHanh.resx">
+      <DependentUpon>frmLocDanhSachBanChapHanh.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thong Ke\LocDanhSachDoanVien\frmDSDV.resx">
+      <DependentUpon>frmDSDV.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thong Ke\Moi Quan He Hon Nhan Con Cai\frmMoiQuanHeHonNhanConCai.resx">
+      <DependentUpon>frmMoiQuanHeHonNhanConCai.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="bin\Debug\TongHop.vshost.exe.config" />
+    <None Include="bin\Release\HRM_QLRAC.exe.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\a.gif" />
+    <Content Include="bin\Debug\af-ZA\HRM_QLRAC.resources.dll" />
+    <Content Include="bin\Debug\af\HRM_QLRAC.resources.dll" />
+    <Content Include="bin\Debug\CollapsibleSplitter.DLL" />
+    <Content Include="bin\Debug\Joaqs.UI.DLL" />
+    <Content Include="bin\Debug\Microsoft.Office.Interop.Excel.dll" />
+    <Content Include="bin\Debug\Microsoft.Vbe.Interop.dll" />
+    <Content Include="bin\Debug\SandBar.DLL" />
+    <Content Include="bin\Debug\XPCommonControls.DLL" />
+    <Content Include="bin\Debug\XPExplorerBar.DLL" />
+    <Content Include="bin\Release\af-ZA\HRM_QLRAC.resources.dll" />
+    <Content Include="bin\Release\af\HRM_QLRAC.resources.dll" />
+    <Content Include="bin\Release\HRM_QLRAC.exe" />
+    <Content Include="bin\Release\HRM_QLRAC.pdb" />
+    <Content Include="Huy-hieu-moi-CDVN-trong-suot.ico" />
+    <Content Include="Resources\Tatice-Operating-Systems-Globe.ico" />
+    <None Include="Resources\Taiwan.png" />
+    <None Include="Resources\AddNew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="MSCommLib1">
+      <Guid>{648A5603-2C6E-101B-82B6-000000000014}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="MSFlexGridLib">
+      <Guid>{5E9E78A0-531B-11CF-91F6-C2863C385E30}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\Layout\" />
+    <Folder Include="bin\Debug\Reports\Danhmuc\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

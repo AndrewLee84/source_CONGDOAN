@@ -1,0 +1,107 @@
+﻿Public Class objChamLoDoanVien
+    Public m_sMaNV As String
+    Public m_sThang As String
+    Public m_dSoTien As String
+    Public m_sLyDo As String
+    Public m_sGhiChu As String
+    Public m_sChonBang As Integer
+    Public m_bNgheo As Boolean
+    Public m_bCanNgheo As Boolean
+
+    Public Property MANV() As String
+        Get
+            Return Me.m_sMaNV
+        End Get
+        Set(ByVal value As String)
+            Me.m_sMaNV = value
+        End Set
+    End Property
+
+    Public Property THANG() As String
+        Get
+            Return Me.m_sThang
+        End Get
+        Set(ByVal value As String)
+            Me.m_sThang = value
+        End Set
+    End Property
+
+    Public Property SOTIEN() As String
+        Get
+            Return Me.m_dSoTien
+        End Get
+        Set(ByVal value As String)
+            Me.m_dSoTien = value
+        End Set
+    End Property
+
+    Public Property LYDO() As String
+        Get
+            Return Me.m_sLyDo
+        End Get
+        Set(ByVal value As String)
+            Me.m_sLyDo = value
+        End Set
+    End Property
+
+    Public Property GHICHU() As String
+        Get
+            Return Me.m_sGhiChu
+        End Get
+        Set(ByVal value As String)
+            Me.m_sGhiChu = value
+        End Set
+    End Property
+
+    Public Property CHONBANG() As Integer
+        Get
+            Return Me.m_sChonBang
+        End Get
+        Set(ByVal value As Integer)
+            Me.m_sChonBang = value
+        End Set
+    End Property
+
+    Public Property NGHEO() As Boolean
+        Get
+            Return Me.m_bNgheo
+        End Get
+        Set(ByVal value As Boolean)
+            Me.m_bNgheo = value
+        End Set
+    End Property
+
+    Public Property CANNGHEO() As Boolean
+        Get
+            Return Me.m_bCanNgheo
+        End Get
+        Set(ByVal value As Boolean)
+            Me.m_bCanNgheo = value
+        End Set
+    End Property
+
+    Public Overridable Function SetNull() As Boolean
+        Dim flag As Boolean
+        Me.MANV = ""
+        Me.THANG = ""
+        Me.SOTIEN = 0
+        Me.LYDO = ""
+        Me.GHICHU = ""
+        Me.CHONBANG = 0
+        Me.NGHEO = False
+        Me.CANNGHEO = False
+        Return flag
+    End Function
+
+    Public Overridable Function SetValue(ByVal manv As String, ByVal thang As String, ByVal sotien As String, ByVal lydo As String, ByVal ghichu As String, ByVal chonbang As Integer, ByVal ngheo As Boolean, ByVal canngheo As Boolean) As Boolean
+        Me.MANV = manv
+        Me.THANG = thang
+        Me.SOTIEN = sotien
+        Me.LYDO = lydo
+        Me.GHICHU = ghichu
+        Me.CHONBANG = chonbang
+        Me.NGHEO = ngheo
+        Me.CANNGHEO = canngheo
+        Return False
+    End Function
+End Class

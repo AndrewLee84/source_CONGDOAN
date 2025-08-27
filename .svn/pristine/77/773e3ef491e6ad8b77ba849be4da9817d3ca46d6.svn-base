@@ -1,0 +1,75 @@
+﻿Public Class obj_DSNQSN
+    Public Overridable Function Setnull() As Boolean
+        Dim flag As Boolean
+        Me.ChonBang = 0
+        Return flag
+    End Function
+    Public Overridable Function setvalue(ByVal m_ChonTable As Integer) As Boolean
+        Me.ChonBang = m_sChonTable
+        Return False
+    End Function
+    Public Property NBD() As String
+        Get
+            Return Me.m_sNBD
+        End Get
+        Set(ByVal Value As String)
+            Me.m_sNBD = Value
+        End Set
+    End Property
+    Public Property NKT() As String
+        Get
+            Return Me.m_sNKT
+        End Get
+        Set(ByVal Value As String)
+            Me.m_sNKT = Value
+        End Set
+    End Property
+    Public Property dNBD() As Integer
+        Get
+            Return Me.m_dNBD
+        End Get
+        Set(ByVal Value As Integer)
+            Me.m_dNBD = Value
+        End Set
+    End Property
+    Public Property dNKT() As Integer
+        Get
+            Return Me.m_dNKT
+        End Get
+        Set(ByVal Value As Integer)
+            Me.m_dNKT = Value
+        End Set
+    End Property
+    Public Property mNBD() As Integer
+        Get
+            Return Me.m_mNBD
+        End Get
+        Set(ByVal Value As Integer)
+            Me.m_mNBD = Value
+        End Set
+    End Property
+    Public Property mNKT() As Integer
+        Get
+            Return Me.m_mNKT
+        End Get
+        Set(ByVal Value As Integer)
+            Me.m_mNKT = Value
+        End Set
+    End Property
+    Public Property ChonBang() As Integer
+        Get
+            Return Me.m_sChonTable
+        End Get
+        Set(ByVal Value As Integer)
+            Me.m_sChonTable = Value
+        End Set
+    End Property
+    Public m_sDV As String
+    Public m_sNBD As String
+    Public m_sNKT As String
+    Public m_dNBD As Integer
+    Public m_dNKT As Integer
+    Public m_mNBD As Integer
+    Public m_mNKT As Integer
+    Public m_sChonTable As Integer
+End Class

@@ -1,0 +1,129 @@
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\ResolveAssemblyReference.cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\Interop.MSCommLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\Interop.MSFlexGridLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.MyResource.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.FrmConnectDB.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.frmMainMain.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.Resources.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.frmStatus.resources
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.exe.licenses
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\HRM_CONGDOAN.exe.config
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\HRM_CONGDOAN.exe
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\HRM_CONGDOAN.pdb
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\HRM_CONGDOAN.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\CollapsibleSplitter.DLL
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Joaqs.UI.DLL
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\log4net.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Microsoft.Vbe.Interop.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\MSCommLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\office.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\SandBar.DLL
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\XPCommonControls.DLL
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\XPExplorerBar.DLL
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\bin\Release\Interop.MSFlexGridLib.dll
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.exe
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.xml
+D:\PHAN MEM CONG DOAN\HRM_CONGDOAN\obj\Release\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.exe.config
+E:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.exe
+E:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.xml
+E:\SVN_CONGDOAN\bin\Release\CollapsibleSplitter.DLL
+E:\SVN_CONGDOAN\bin\Release\Joaqs.UI.DLL
+E:\SVN_CONGDOAN\bin\Release\log4net.dll
+E:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Excel.dll
+E:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.dll
+E:\SVN_CONGDOAN\bin\Release\Microsoft.Vbe.Interop.dll
+E:\SVN_CONGDOAN\bin\Release\MSCommLib.dll
+E:\SVN_CONGDOAN\bin\Release\office.dll
+E:\SVN_CONGDOAN\bin\Release\SandBar.DLL
+E:\SVN_CONGDOAN\bin\Release\XPCommonControls.DLL
+E:\SVN_CONGDOAN\bin\Release\XPExplorerBar.DLL
+E:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+E:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.xml
+E:\SVN_CONGDOAN\obj\Release\ResolveAssemblyReference.cache
+E:\SVN_CONGDOAN\obj\Release\Interop.MSCommLib.dll
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.MyResource.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.FrmConnectDB.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmMainMain.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.Resources.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmStatus.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.exe.licenses
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.exe
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.xml
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.pdb
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmChamLoDoanVien.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmHoTroTrungThu.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmBCHDCongDoan.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmDSNQSN.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmDSDV.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienTLV.resources
+E:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienTHDV.resources
+D:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.exe.config
+D:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.exe
+D:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.pdb
+D:\SVN_CONGDOAN\bin\Release\HRM_CONGDOAN.xml
+D:\SVN_CONGDOAN\bin\Release\CollapsibleSplitter.DLL
+D:\SVN_CONGDOAN\bin\Release\Joaqs.UI.DLL
+D:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Excel.dll
+D:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.dll
+D:\SVN_CONGDOAN\bin\Release\Microsoft.Vbe.Interop.dll
+D:\SVN_CONGDOAN\bin\Release\MSCommLib.dll
+D:\SVN_CONGDOAN\bin\Release\office.dll
+D:\SVN_CONGDOAN\bin\Release\SandBar.DLL
+D:\SVN_CONGDOAN\bin\Release\XPCommonControls.DLL
+D:\SVN_CONGDOAN\bin\Release\XPExplorerBar.DLL
+D:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.SmartTag.dll
+D:\SVN_CONGDOAN\bin\Release\Microsoft.Office.Interop.Word.xml
+D:\SVN_CONGDOAN\bin\Release\Interop.MSFlexGridLib.dll
+D:\SVN_CONGDOAN\obj\Release\ResolveAssemblyReference.cache
+D:\SVN_CONGDOAN\obj\Release\Interop.MSCommLib.dll
+D:\SVN_CONGDOAN\obj\Release\Interop.MSFlexGridLib.dll
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.ResolveComReference.cache
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmCapNhatHoSoDoanVien.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmChamLoDoanVien.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienTLV.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienTHDV.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmConDoanVienHocGioi.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmHoTroTrungThu.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKhenThuongDoanVien.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKetNapDoanVienMoi.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmWaitingKetNapDoanVien.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmKyLuatDoanVien.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmLapDSDoanPhi.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmTienDoanPhi_ThuKhac.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmQuanHeCongDoan.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.MyResource.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.FrmConnectDB.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmMainMain.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.Resources.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmStatus.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmBCHDCongDoan.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmDSNQSN.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmLocDanhSachBanChapHanh.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmDSDV.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.frmMoiQuanHeHonNhanConCai.resources
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.vbproj.GenerateResource.Cache
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.exe.licenses
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.exe
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.xml
+D:\SVN_CONGDOAN\obj\Release\HRM_CONGDOAN.pdb
