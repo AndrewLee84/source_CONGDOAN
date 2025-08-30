@@ -22,17 +22,17 @@ Partial Class frmTienDoanPhi_ThuKhac
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim Appearance3 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Dim Appearance4 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Me.UltraGroupBox1 = New Infragistics.Win.Misc.UltraGroupBox
-        Me.nuTienThuKhac = New Infragistics.Win.UltraWinEditors.UltraNumericEditor
-        Me.nuTienDP = New Infragistics.Win.UltraWinEditors.UltraNumericEditor
-        Me.Label2 = New System.Windows.Forms.Label
-        Me.Label1 = New System.Windows.Forms.Label
-        Me.btnChon = New Infragistics.Win.Misc.UltraButton
-        Me.btnDong = New Infragistics.Win.Misc.UltraButton
+        Dim Appearance3 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Dim Appearance4 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Me.UltraGroupBox1 = New Infragistics.Win.Misc.UltraGroupBox()
+        Me.nuTienThuKhac = New Infragistics.Win.UltraWinEditors.UltraNumericEditor()
+        Me.nuTienDP = New Infragistics.Win.UltraWinEditors.UltraNumericEditor()
+        Me.Label2 = New System.Windows.Forms.Label()
+        Me.Label1 = New System.Windows.Forms.Label()
+        Me.btnChon = New Infragistics.Win.Misc.UltraButton()
+        Me.btnDong = New Infragistics.Win.Misc.UltraButton()
         CType(Me.UltraGroupBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.UltraGroupBox1.SuspendLayout()
         CType(Me.nuTienThuKhac, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -73,6 +73,7 @@ Partial Class frmTienDoanPhi_ThuKhac
         Me.nuTienDP.NumericType = Infragistics.Win.UltraWinEditors.NumericType.[Double]
         Me.nuTienDP.Size = New System.Drawing.Size(148, 23)
         Me.nuTienDP.TabIndex = 3
+        Me.nuTienDP.Visible = False
         '
         'Label2
         '
@@ -95,7 +96,7 @@ Partial Class frmTienDoanPhi_ThuKhac
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(103, 20)
         Me.Label1.TabIndex = 1
-        Me.Label1.Text = "Tiền đoàn phí :"
+        Me.Label1.Text = "Đoàn phí 0.5%"
         Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'btnChon
