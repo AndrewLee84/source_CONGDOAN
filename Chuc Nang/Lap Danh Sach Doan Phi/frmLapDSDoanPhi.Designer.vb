@@ -22,44 +22,44 @@ Partial Class frmLapDSDoanPhi
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container
+        Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frmLapDSDoanPhi))
-        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Dim UltraTab3 As Infragistics.Win.UltraWinTabControl.UltraTab = New Infragistics.Win.UltraWinTabControl.UltraTab
-        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance
-        Me.UltraTabPageControl2 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl
-        Me.Label1 = New System.Windows.Forms.Label
-        Me.dtpThangNam = New System.Windows.Forms.DateTimePicker
+        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Dim UltraTab3 As Infragistics.Win.UltraWinTabControl.UltraTab = New Infragistics.Win.UltraWinTabControl.UltraTab()
+        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
+        Me.UltraTabPageControl2 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl()
+        Me.Label1 = New System.Windows.Forms.Label()
+        Me.dtpThangNam = New System.Windows.Forms.DateTimePicker()
         Me.ImageList1 = New System.Windows.Forms.ImageList(Me.components)
-        Me.btnLapDSDP = New TD.SandBar.ButtonItem
-        Me.dgrBC = New Infragistics.Win.UltraWinGrid.UltraGrid
-        Me.pnlDetail = New System.Windows.Forms.Panel
-        Me.XpCaption1 = New SteepValley.Windows.Forms.XPCaption
-        Me.tab = New Infragistics.Win.UltraWinTabControl.UltraTabControl
-        Me.UltraTabSharedControlsPage1 = New Infragistics.Win.UltraWinTabControl.UltraTabSharedControlsPage
-        Me.pnlButton = New System.Windows.Forms.Panel
-        Me.ToolBar1 = New TD.SandBar.ToolBar
-        Me.btnCapNhat = New TD.SandBar.ButtonItem
-        Me.btnXemDSDP = New TD.SandBar.ButtonItem
-        Me.btnExcel = New TD.SandBar.ButtonItem
-        Me.XpCaption2 = New SteepValley.Windows.Forms.XPCaption
-        Me.pnlList = New System.Windows.Forms.Panel
-        Me.UltraGroupBox1 = New Infragistics.Win.Misc.UltraGroupBox
-        Me.splDetail = New NJFLib.Controls.CollapsibleSplitter
+        Me.btnLapDSDP = New TD.SandBar.ButtonItem()
+        Me.dgrBC = New Infragistics.Win.UltraWinGrid.UltraGrid()
+        Me.pnlDetail = New System.Windows.Forms.Panel()
+        Me.XpCaption1 = New SteepValley.Windows.Forms.XPCaption()
+        Me.tab = New Infragistics.Win.UltraWinTabControl.UltraTabControl()
+        Me.UltraTabSharedControlsPage1 = New Infragistics.Win.UltraWinTabControl.UltraTabSharedControlsPage()
+        Me.pnlButton = New System.Windows.Forms.Panel()
+        Me.ToolBar1 = New TD.SandBar.ToolBar()
+        Me.btnCapNhat = New TD.SandBar.ButtonItem()
+        Me.btnXemDSDP = New TD.SandBar.ButtonItem()
+        Me.btnExcel = New TD.SandBar.ButtonItem()
+        Me.XpCaption2 = New SteepValley.Windows.Forms.XPCaption()
+        Me.pnlList = New System.Windows.Forms.Panel()
+        Me.UltraGroupBox1 = New Infragistics.Win.Misc.UltraGroupBox()
+        Me.splDetail = New NJFLib.Controls.CollapsibleSplitter()
         Me.UltraGridExcelExporter1 = New Infragistics.Win.UltraWinGrid.ExcelExport.UltraGridExcelExporter(Me.components)
-        Me.SaveFileDialog1 = New System.Windows.Forms.SaveFileDialog
-        Me._frmLapDSDoanPhi_Toolbars_Dock_Area_Bottom = New Infragistics.Win.UltraWinToolbars.UltraToolbarsDockArea
-        Me.UltraTabPageControl3 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl
-        Me.UltraNumericEditor1 = New Infragistics.Win.UltraWinEditors.UltraNumericEditor
-        Me.UltraNumericEditor2 = New Infragistics.Win.UltraWinEditors.UltraNumericEditor
-        Me.Label5 = New System.Windows.Forms.Label
-        Me.Label6 = New System.Windows.Forms.Label
-        Me.UltraComboEditor1 = New Infragistics.Win.UltraWinEditors.UltraComboEditor
-        Me.DateTimePicker1 = New System.Windows.Forms.DateTimePicker
-        Me.Label7 = New System.Windows.Forms.Label
-        Me.Label8 = New System.Windows.Forms.Label
-        Me.UltraTabSharedControlsPage2 = New Infragistics.Win.UltraWinTabControl.UltraTabSharedControlsPage
-        Me.UltraTabPageControl4 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl
+        Me.SaveFileDialog1 = New System.Windows.Forms.SaveFileDialog()
+        Me._frmLapDSDoanPhi_Toolbars_Dock_Area_Bottom = New Infragistics.Win.UltraWinToolbars.UltraToolbarsDockArea()
+        Me.UltraTabPageControl3 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl()
+        Me.UltraNumericEditor1 = New Infragistics.Win.UltraWinEditors.UltraNumericEditor()
+        Me.UltraNumericEditor2 = New Infragistics.Win.UltraWinEditors.UltraNumericEditor()
+        Me.Label5 = New System.Windows.Forms.Label()
+        Me.Label6 = New System.Windows.Forms.Label()
+        Me.UltraComboEditor1 = New Infragistics.Win.UltraWinEditors.UltraComboEditor()
+        Me.DateTimePicker1 = New System.Windows.Forms.DateTimePicker()
+        Me.Label7 = New System.Windows.Forms.Label()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.UltraTabSharedControlsPage2 = New Infragistics.Win.UltraWinTabControl.UltraTabSharedControlsPage()
+        Me.UltraTabPageControl4 = New Infragistics.Win.UltraWinTabControl.UltraTabPageControl()
         Me.UltraTabPageControl2.SuspendLayout()
         CType(Me.dgrBC, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.pnlDetail.SuspendLayout()
@@ -206,8 +206,8 @@ Partial Class frmLapDSDoanPhi
         'ToolBar1
         '
         Me.ToolBar1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
-                    Or System.Windows.Forms.AnchorStyles.Left) _
-                    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+            Or System.Windows.Forms.AnchorStyles.Left) _
+            Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ToolBar1.Buttons.AddRange(New TD.SandBar.ToolbarItemBase() {Me.btnLapDSDP, Me.btnCapNhat, Me.btnXemDSDP, Me.btnExcel})
         Me.ToolBar1.Dock = System.Windows.Forms.DockStyle.None
         Me.ToolBar1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))

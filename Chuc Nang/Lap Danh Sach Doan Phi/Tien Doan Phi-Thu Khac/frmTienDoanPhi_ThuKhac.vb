@@ -33,4 +33,8 @@ Public Class frmTienDoanPhi_ThuKhac
         Me.Close()
         Me.flag = False
     End Sub
+
+    Private Sub nuTienDP_ValueChanged(sender As Object, e As EventArgs) Handles nuTienDP.ValueChanged
+
+    End Sub
 End Class

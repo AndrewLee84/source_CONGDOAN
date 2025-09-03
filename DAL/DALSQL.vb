@@ -249,7 +249,7 @@ Public Class DALSQL
                 Me.ser = "192.168.71.5"
                 Me.db = "P0104-TYTHAC"
                 Me.uid = "sa"
-                Me.pass = "scc"
+                Me.pass = "IT@Admin17"
 
                 If ((StringType.StrCmp(Me.ser, "", False) = 0) Or (StringType.StrCmp(Me.db, "", False) = 0)) Then
                     Throw New Exception(mError.getMSG(3))

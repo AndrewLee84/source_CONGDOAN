@@ -68,12 +68,12 @@ Partial Class frmTienDoanPhi_ThuKhac
         '
         'nuTienDP
         '
+        Me.nuTienDP.Enabled = False
         Me.nuTienDP.Location = New System.Drawing.Point(114, 22)
         Me.nuTienDP.Name = "nuTienDP"
         Me.nuTienDP.NumericType = Infragistics.Win.UltraWinEditors.NumericType.[Double]
         Me.nuTienDP.Size = New System.Drawing.Size(148, 23)
         Me.nuTienDP.TabIndex = 3
-        Me.nuTienDP.Visible = False
         '
         'Label2
         '
@@ -96,7 +96,7 @@ Partial Class frmTienDoanPhi_ThuKhac
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(103, 20)
         Me.Label1.TabIndex = 1
-        Me.Label1.Text = "Đoàn phí 0.5%"
+        Me.Label1.Text = "Đoàn phí 0.5% :"
         Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'btnChon

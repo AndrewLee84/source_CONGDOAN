@@ -310,6 +310,7 @@ Thoat:
         Dim obj As New objLapDSDoanPhi
 
         Dim frmTienDP As New frmTienDoanPhi_ThuKhac
+        frmTienDP.nuTienDP.Enabled = True  'Mở texbox cho nhập đoàn phí ngoại lệ'
         frmTienDP.ShowDialog()
         modForm = 0
 

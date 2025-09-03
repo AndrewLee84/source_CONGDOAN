@@ -26,7 +26,7 @@ Imports System.Windows.Forms
         Dim varEncrypt As String = "192.168.71.5"
         Dim str As String = "P0104-TYTHAC"
         Dim str5 As String = "sa"
-        Dim str2 As String = "scc"
+        Dim str2 As String = "IT@Admin17"
         If ((StringType.StrCmp(varEncrypt, "", False) = 0) Or (StringType.StrCmp(str, "", False) = 0)) Then
             Return False
         End If
@@ -89,7 +89,7 @@ Imports System.Windows.Forms
     Public Shared m_sServer As String = "."
     Public Shared m_sTextMenu As String = "hh"
     Public Shared m_sThuMuc As String = "."
-    Public Shared m_StrApplication As String = "TYBACH"
+    Public Shared m_StrApplication As String = "TYTHAC"
     Public Shared m_strSerial As String
     Public Shared PassLogin As String = ""
     Public Shared Reg As Boolean = False
